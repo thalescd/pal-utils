@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breeding tree - Pal Utils</title>
+<link rel="stylesheet" href="breeding-tree.css">
+</head>
+<body>
+<aside id="panel" data-label="palSelection">
+  <header id="header"></header>
+  <div id="controls">
+    <input id="search" type="search" autocomplete="off" spellcheck="false">
+    <label id="sortLabel"><span data-text="sortBy"></span>
+      <select id="sort">
+        <option value="level" data-text="byLevel"></option>
+        <option value="owned" data-text="byOwned"></option>
+        <option value="name" data-text="byName"></option>
+      </select>
+    </label>
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <ul id="list"></ul>
+  <footer id="footer">
+    <p data-text="footer"></p>
+    <button id="openCredits" data-text="credits"></button>
+    <select id="language" data-label="language">
+      <option value="en" lang="en">English</option>
+      <option value="pt" lang="pt-BR">Português</option>
+    </select>
+  </footer>
+</aside>
+<main id="area">
+  <div id="stage"><svg id="lines" aria-hidden="true"></svg><div id="nodes"></div></div>
+  <p id="empty" data-text="empty"></p>
+  <div id="toolbar">
+    <details id="file">
+      <summary data-text="file"></summary>
+      <div>
+        <button id="exportImage" data-text="exportImage"></button>
+        <button id="exportJson" data-text="exportJson"></button>
+        <button id="importJson" data-text="importJson"></button>
+      </div>
+    </details>
+    <input id="filePicker" type="file" accept=".json,application/json" hidden>
+    <button id="undo" title="Ctrl+Z" data-text="undo"></button>
+    <button id="fit" data-text="fit"></button>
+    <button id="zoomOut" data-label="zoomOut">−</button>
+    <button id="zoomIn" data-label="zoomIn">+</button>
+  </div>
+  <p id="message" role="alert" hidden></p>
+  <div id="summary"></div>
+</main>
+<dialog id="credits" aria-labelledby="creditsTitle">
+  <h2 id="creditsTitle" data-text="credits"></h2>
+  <div id="creditsText"></div>
+  <form method="dialog"><button data-text="close"></button></form>
+</dialog>
+<script src="shared/data.js"></script>
+<script src="shared/language.js"></script>
+<script src="shared/owned.js"></script>
+<script src="shared/breeding.js"></script>
+<script src="shared/path.js"></script>
+<script src="breeding-tree-text.js"></script>
+<script src="breeding-tree.js"></script>
+</body>
+</html>
