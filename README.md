@@ -28,4 +28,3 @@ The code is by Thales Castro, under the [MIT license](LICENSE). That license cov
 Full texts are in [`shared/THIRD-PARTY-LICENSES.txt`](shared/THIRD-PARTY-LICENSES.txt).
 
 This is an unofficial, non-commercial fan project, not affiliated with or endorsed by Pocketpair.
-t
